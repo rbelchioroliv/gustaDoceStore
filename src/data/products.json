@@ -1,0 +1,116 @@
+[
+  {
+    "id": "prod_01",
+    "title": "Bolo Floresta Negra Supremo",
+    "description": "Camadas de pão de ló de chocolate intenso, umedecidas com licor, recheadas com chantilly fresco e cerejas selecionadas. Coberto com raspas de chocolate nobre.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?q=80&w=800&auto=format&fit=crop"
+      }
+    ],
+    "variants": [
+      {
+        "id": "var_01",
+        "price": {
+          "amount": "145.00"
+        }
+      }
+    ],
+    "onlineStoreUrl": "#"
+  },
+  {
+    "id": "prod_02",
+    "title": "Caixa de Macarons Paris",
+    "description": "Uma seleção de 12 macarons artesanais nos sabores: Pistache, Framboesa, Limão Siciliano, Chocolate Belga, Baunilha e Caramelo Salgado.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?q=80&w=800&auto=format&fit=crop"
+      }
+    ],
+    "variants": [
+      {
+        "id": "var_02",
+        "price": {
+          "amount": "89.90"
+        }
+      }
+    ],
+    "onlineStoreUrl": "#"
+  },
+  {
+    "id": "prod_03",
+    "title": "Cheesecake de Frutas Vermelhas",
+    "description": "Base crocante de biscoito, creme de queijo suave e aveludado, finalizado com uma generosa geleia caseira de morango, amora e mirtilo.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=800&auto=format&fit=crop"
+      }
+    ],
+    "variants": [
+      {
+        "id": "var_03",
+        "price": {
+          "amount": "22.00"
+        }
+      }
+    ],
+    "onlineStoreUrl": "#"
+  },
+  {
+    "id": "prod_04",
+    "title": "Trio de Brigadeiros Gourmet",
+    "description": "O clássico brasileiro elevado a outro nível. Chocolate Belga ao Leite, Chocolate Branco com Ninho e Meio Amargo.",
+    "images": [
+      {
+        "src": "https://cdn.awsli.com.br/2500x2500/1626/1626174/produto/71481269/ee8d8e664c.jpg"
+      }
+    ],
+    "variants": [
+      {
+        "id": "var_04",
+        "price": {
+          "amount": "15.50"
+        }
+      }
+    ],
+    "onlineStoreUrl": "#"
+  },
+  {
+    "id": "prod_05",
+    "title": "Torta de Limão Merengada",
+    "description": "Massa sablé amanteigada, creme de limão siciliano azedinho na medida certa e topo de merengue suíço maçaricado.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?q=80&w=800&auto=format&fit=crop"
+      }
+    ],
+    "variants": [
+      {
+        "id": "var_05",
+        "price": {
+          "amount": "18.00"
+        }
+      }
+    ],
+    "onlineStoreUrl": "#"
+  },
+  {
+    "id": "prod_06",
+    "title": "Donut Glaceado Simpsons",
+    "description": "Massa fofinha frita na hora, cobertura rosa de morango e granulados coloridos. O favorito da casa.",
+    "images": [
+      {
+        "src": "https://thmais.com.br/wp-content/uploads/2023/11/receita-donut-homer-tradicional-the-good-cop.webp"
+      }
+    ],
+    "variants": [
+      {
+        "id": "var_06",
+        "price": {
+          "amount": "12.00"
+        }
+      }
+    ],
+    "onlineStoreUrl": "#"
+  }
+]

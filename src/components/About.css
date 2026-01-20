@@ -1,0 +1,155 @@
+.about-section {
+  position: relative;
+  background-color: #FEFAE0; 
+  padding: 6rem 1rem;
+  overflow: hidden;
+  color: #3E2723;
+}
+
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+
+.about-frame {
+  border: 1px solid #D4A373; 
+  padding: 10px; 
+  background: #fff;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+
+.about-inner-border {
+  border: 2px solid #D4A373;
+  padding: 3rem;
+  text-align: center;
+  position: relative;
+}
+
+
+.about-inner-border::before,
+.about-inner-border::after {
+  content: " ";
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-top: 4px double #D4A373;
+  border-left: 4px double #D4A373;
+  top: 10px;
+  left: 10px;
+}
+
+
+.about-inner-border:hover::before {
+ 
+  width: 100%;
+  height: 100%;
+  transition: 0.8s ease;
+}
+
+.about-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #3E2723;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+
+.ornament-divider {
+  font-size: 2rem;
+  color: #D4A373;
+  margin: 1rem 0 3rem 0;
+  opacity: 0.8;
+}
+
+.ornament-divider span {
+  font-size: 1.5rem;
+  position: relative;
+  top: -3px;
+  margin: 0 10px;
+}
+
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  text-align: left;
+}
+
+.about-text {
+  flex: 1;
+  font-family: 'Lato', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #5D4037;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+}
+
+.signature {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  margin-top: 2rem;
+  color: #D4A373;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px; 
+  box-shadow: 10px 10px 0px #FAEDCD; 
+  filter: sepia(20%); 
+}
+
+
+.arabesque-bg-top,
+.arabesque-bg-bottom {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background-image: radial-gradient(circle, #D4A373 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.2;
+  z-index: 1;
+}
+
+.arabesque-bg-top {
+  top: -50px;
+  right: -50px;
+  border-radius: 50%;
+}
+
+.arabesque-bg-bottom {
+  bottom: -50px;
+  left: -50px;
+  border-radius: 50%;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+  }
+  
+  .about-inner-border {
+    padding: 1.5rem;
+  }
+  
+  .about-title {
+    font-size: 2.2rem;
+  }
+}

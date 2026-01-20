@@ -1,35 +1,82 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React, { useContext } from 'react';
+import Hero from './components/Hero';
+import ProductList from './components/ProductList';
+import Cart from './components/Cart';
+import SmoothScroll from './components/SmoothScroll';
+import ShopProvider, { ShopContext } from './context/ShopContext';
+import './App.css';
 
-function App() {
-  const [count, setCount] = useState(0)
+import About from './components/About';
+
+const Layout = () => {
+  const { openCart, checkout } = useContext(ShopContext);
+
+
+  const handleScrollTo = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      const top = element.offsetTop;
+      window.scrollTo({
+        top: top,
+        behavior: "auto" 
+      });
+    }
+  };
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div className="app-container">
+     
+      <nav className="navbar">
+        <div className="logo">Gusta's Doceria</div>
+        <div className="nav-links">
+          <button
+            onClick={() => handleScrollTo('menu')}
+            className="nav-link-btn" 
+          >
+            Menu
+          </button>
+
+          <button
+            onClick={() => handleScrollTo('sobre')}
+            className="nav-link-btn"
+          >
+            Sobre
+          </button>
+
+          <button className="cart-btn" onClick={openCart}>
+            Carrinho ({checkout.lineItems?.length || 0})
+          </button>
+        </div>
+      </nav>
+
+      <Cart />
+
+   
+      <SmoothScroll>
+        <Hero />
+
+        <section id="menu" className="menu-section">
+          <h2>Nossas Especialidades</h2>
+          <ProductList />
+        </section>
+
+     
+        <About />
+
+        <footer>
+          <p>&copy; 2026 Gusta's Doceria. Feito com amor.</p>
+        </footer>
+      </SmoothScroll>
+    </div>
+  );
+};
+
+function App() {
+  return (
+    <ShopProvider>
+      <Layout />
+    </ShopProvider>
+  );
 }
 
-export default App
+export default App;

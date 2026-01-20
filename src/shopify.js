@@ -1,9 +1,9 @@
 import Client from 'shopify-buy';
 
-// Substitua pelas suas credenciais reais da Shopify
+
 const client = Client.buildClient({
-  domain: 'sua-loja.myshopify.com',
-  storefrontAccessToken: 'seu_token_de_acesso_storefront'
+  domain: 'gustas-doceria.myshopify.com',
+  storefrontAccessToken: 'd01291f260626cce7ccf1bb422833328'
 });
 
 export default client;
